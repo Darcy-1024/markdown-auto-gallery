@@ -1,0 +1,22 @@
+{
+  "name": "markdown-auto-gallery",
+  "version": "0.1.0",
+  "type": "module",
+  "license": "MIT",
+  "author": "Darcy-1024",
+  "engines": { "node": "^22.12.0 || >=24.0.0" },
+  "exports": { ".": { "types": "./dist/lib/index.d.ts", "default": "./dist/lib/index.js" } },
+  "files": ["dist/lib"],
+  "scripts": {
+    "dev": "vite --configLoader native",
+    "build": "vite build --configLoader native && tsc -p tsconfig.lib.json",
+    "preview": "vite preview --configLoader native",
+    "check": "tsc --noEmit",
+    "test": "node --test src/markdown-auto-gallery.test.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "~5.9.3",
+    "vite": "^7.0.0"
+  }
+}
