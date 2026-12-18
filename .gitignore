@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.vite/
+*.log
+*.local
+*.tsbuildinfo
+.DS_Store
+package-lock.json
